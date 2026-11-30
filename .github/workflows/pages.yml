@@ -17,7 +17,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Unpack project for build
         run: |
-          echo '46dff6ce8ade9c36eb68aa18a5c751c661a3a23482fcedf69d98149b54a3ca86  credit-business-source.zip' | sha256sum --check
+          echo '77d3f977a805cc0142cd92c4cdd92542725d5a6c6a7fa695ad3cb5d78b52b1b4  credit-business-source.zip' | sha256sum --check
           unzip -o credit-business-source.zip
       - uses: actions/setup-node@v4
         with:
